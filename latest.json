@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.1",
-  "version": "0.0.1",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.1.zip",
-  "checksum": "7412ef99cb812c314692e2abd5adb9044f1612ec040bcb3aadebc8ac20523fdb",
+  "bundleId": "0.0.2",
+  "version": "0.0.2",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.2.zip",
+  "checksum": "633e642ef3a3b3eae448cfac740c760e4bdb12b1fa6faad2f6d4b0d422853c18",
   "minAppVersion": "1.0.0",
-  "notes": "Pegbound first OTA bundle: Black Spire climb, forced landscape scaling fix."
+  "notes": "Peg board persists between shots — replenishes only when the reset rune is hit or all pegs are popped. Menu scrolling fixed; right stick scrolls in menus."
 }
