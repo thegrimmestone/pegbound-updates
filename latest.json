@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.5",
-  "version": "0.0.5",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.5.zip",
-  "checksum": "7dbcea4980dbe4ab5ef9a6c505cd3a2dd367ee41b22b16b22dff934b31c6a895",
+  "bundleId": "0.0.6",
+  "version": "0.0.6",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.6.zip",
+  "checksum": "517da73ae7e393f6a96ca7168610c3cac9530cc41a780ef97b4071534c6394ec",
   "minAppVersion": "1.0.0",
-  "notes": "10 floors x 10 rooms branching maps, guardian every floor, endless continue after floor 10, one Wishful Item per won run, codex exit fixed, hints bar removed, mechanics-only descriptions, optimization pass"
+  "notes": "Magazine vertical on the left, peg arena fills the screen, Peglin curved rails: 2-touch pegs, no knockback."
 }
