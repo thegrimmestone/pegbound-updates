@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.2",
-  "version": "0.0.2",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.2.zip",
-  "checksum": "633e642ef3a3b3eae448cfac740c760e4bdb12b1fa6faad2f6d4b0d422853c18",
+  "bundleId": "0.0.3",
+  "version": "0.0.3",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.3.zip",
+  "checksum": "fe589b2974adf96915314b4101d91e042f7777442da111e8d501aba46c781b14",
   "minAppVersion": "1.0.0",
-  "notes": "Peg board persists between shots — replenishes only when the reset rune is hit or all pegs are popped. Menu scrolling fixed; right stick scrolls in menus."
+  "notes": "Whole-shot crit, two-hit bombs, discard/reload tempo, gold-peg purchase economy, lanes/targeting, modal pause, honest intents, much harder."
 }
