@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.3",
-  "version": "0.0.3",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.3.zip",
-  "checksum": "fe589b2974adf96915314b4101d91e042f7777442da111e8d501aba46c781b14",
+  "bundleId": "0.0.4",
+  "version": "0.0.4",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.4.zip",
+  "checksum": "56b9cfe8c278ef9064379b7a5c7d14f67df6ba263aa92e5400179c199287c89e",
   "minAppVersion": "1.0.0",
-  "notes": "Whole-shot crit, two-hit bombs, discard/reload tempo, gold-peg purchase economy, lanes/targeting, modal pause, honest intents, much harder."
+  "notes": "Structure pass: 10 floors, navigation launches decide your next room, meta progression with deeds and codex, wish pool of win-only orbs/trinkets, 3 save slots with progression bars, 4 starting characters, pause menu, orb magazine, Ironhide trimmed and stuck-orb failsafe."
 }
