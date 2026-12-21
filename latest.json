@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.7",
-  "version": "0.0.7",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.7.zip",
-  "checksum": "5a9872925dd1a2f20c0697092f751ee911308f850cdda1b4035c60e132cb420d",
+  "bundleId": "0.0.8",
+  "version": "0.0.8",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.8.zip",
+  "checksum": "da276a13f10c8d400df6c2bf4b8c31e9824f6ed552b12e6e61722f532c2d54d6",
   "minAppVersion": "1.0.0",
-  "notes": "Rails special but no damage, crit turns board green, orb buffs, more ??? + skew relics + Quiet Sigil, 87 trinkets, earned-only completion, end-of-run unlock summary, custom runs + in-run bans"
+  "notes": "Gilded Jaw trinket: half the pegs in navigation boards are gold pegs, the other half take 2 gold when hit."
 }
