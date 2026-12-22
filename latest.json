@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.10",
-  "version": "0.0.10",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.10.zip",
-  "checksum": "9efbdcc79f48b111e018d20e999c73b667c72bbcbd0bb23f071bbfd340bd2e8f",
+  "bundleId": "0.0.11",
+  "version": "0.0.11",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.11.zip",
+  "checksum": "0ed572c2e67d1353c01f83423642599ab218db10c9f4b4591e64b08ea6800da1",
   "minAppVersion": "1.0.0",
-  "notes": "Fragment of Wrath wears Matt's doodle"
+  "notes": "Optimistic UI, burst stutter fix, Yellow Eyed King eyes back in his robe"
 }
