@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.9",
-  "version": "0.0.9",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.9.zip",
-  "checksum": "2b33d424d46dd1ebee351cc08d75d41f59765cb3430f44fb57bf884774b9dbbe",
+  "bundleId": "0.0.10",
+  "version": "0.0.10",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.10.zip",
+  "checksum": "9efbdcc79f48b111e018d20e999c73b667c72bbcbd0bb23f071bbfd340bd2e8f",
   "minAppVersion": "1.0.0",
-  "notes": "Five new trinkets: Blood Feud, Off Your Hands, Lynch-45, Invictus Edge, Graviton's Grace."
+  "notes": "Fragment of Wrath wears Matt's doodle"
 }
