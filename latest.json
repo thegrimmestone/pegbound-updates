@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.11",
-  "version": "0.0.11",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.11.zip",
-  "checksum": "0ed572c2e67d1353c01f83423642599ab218db10c9f4b4591e64b08ea6800da1",
+  "bundleId": "0.0.12",
+  "version": "0.0.12",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.12.zip",
+  "checksum": "58cd2ab3019c1b65c2d3a5cc43827130af3ef2c2613b8a19d3e86933f3306dab",
   "minAppVersion": "1.0.0",
-  "notes": "Optimistic UI, burst stutter fix, Yellow Eyed King eyes back in his robe"
+  "notes": "Glow budget, bomb-chain perf, tap-to-skip beats, dt clamp"
 }
