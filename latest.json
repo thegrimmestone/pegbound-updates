@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.13",
-  "version": "0.0.13",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.13.zip",
-  "checksum": "4d007640e9b32666dff97b4923c41166bd82841e7a3cb70e7c80603b8da22647",
+  "bundleId": "0.0.14",
+  "version": "0.0.14",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.14.zip",
+  "checksum": "386633de41a298ecda7b8e0a181df8fea5ca592da22471bc36c173af47c28b11",
   "minAppVersion": "1.0.0",
-  "notes": "Content expansion: 8 new boards, rubber/shielded/webbed pegs, 16 orbs, 20 trinkets, 12 deeds"
+  "notes": "Perf: paced proc chains, trinket slider, floater diet, crit readability"
 }
