@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.12",
-  "version": "0.0.12",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.12.zip",
-  "checksum": "58cd2ab3019c1b65c2d3a5cc43827130af3ef2c2613b8a19d3e86933f3306dab",
+  "bundleId": "0.0.13",
+  "version": "0.0.13",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.13.zip",
+  "checksum": "4d007640e9b32666dff97b4923c41166bd82841e7a3cb70e7c80603b8da22647",
   "minAppVersion": "1.0.0",
-  "notes": "Glow budget, bomb-chain perf, tap-to-skip beats, dt clamp"
+  "notes": "Content expansion: 8 new boards, rubber/shielded/webbed pegs, 16 orbs, 20 trinkets, 12 deeds"
 }
