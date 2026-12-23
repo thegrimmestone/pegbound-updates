@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.14",
-  "version": "0.0.14",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.14.zip",
-  "checksum": "386633de41a298ecda7b8e0a181df8fea5ca592da22471bc36c173af47c28b11",
+  "bundleId": "0.0.15",
+  "version": "0.0.15",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.15.zip",
+  "checksum": "2aba3e5a2a6adce00bdb4023789fa4586065bffce2a6196e32f03ef3cd7b10a2",
   "minAppVersion": "1.0.0",
-  "notes": "Perf: paced proc chains, trinket slider, floater diet, crit readability"
+  "notes": "Balance: 50% peg-value conversion + conversion trinkets, enemy storage/speed, Coin cap, trinket tooltip, 15 new boards"
 }
