@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.15",
-  "version": "0.0.15",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.15.zip",
-  "checksum": "2aba3e5a2a6adce00bdb4023789fa4586065bffce2a6196e32f03ef3cd7b10a2",
+  "bundleId": "0.0.16",
+  "version": "0.0.16",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.16.zip",
+  "checksum": "ca304968a220c7f41e146c501d3da592658d20f9869d185e3e568d98ca0c23fe",
   "minAppVersion": "1.0.0",
-  "notes": "Balance: 50% peg-value conversion + conversion trinkets, enemy storage/speed, Coin cap, trinket tooltip, 15 new boards"
+  "notes": "Aim range widened to hit the walls: AIM_MAX 110deg combat+nav, all inputs"
 }
