@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.16",
-  "version": "0.0.16",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.16.zip",
-  "checksum": "ca304968a220c7f41e146c501d3da592658d20f9869d185e3e568d98ca0c23fe",
+  "bundleId": "0.0.17",
+  "version": "0.0.17",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.17.zip",
+  "checksum": "b15ade648d9ed2d2f4290cc3b5960bd6ae72171e27241b6ec1c28dfce6d73b27",
   "minAppVersion": "1.0.0",
-  "notes": "Aim range widened to hit the walls: AIM_MAX 110deg combat+nav, all inputs"
+  "notes": "Special pegs persist between shots, only gold pegs move"
 }
