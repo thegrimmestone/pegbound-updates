@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.17",
-  "version": "0.0.17",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.17.zip",
-  "checksum": "b15ade648d9ed2d2f4290cc3b5960bd6ae72171e27241b6ec1c28dfce6d73b27",
+  "bundleId": "0.0.18",
+  "version": "0.0.18",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.18.zip",
+  "checksum": "bff98b90b48953e4ddd366a59d8704a8e89f932ebc601318d7f506990682426e",
   "minAppVersion": "1.0.0",
-  "notes": "Special pegs persist between shots, only gold pegs move"
+  "notes": "Hestia's Flame, distinct climbers, rail navigation boards, difficulty toggles, starting relics"
 }
