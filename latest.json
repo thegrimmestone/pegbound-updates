@@ -1,8 +1,8 @@
 {
-  "bundleId": "0.0.18",
-  "version": "0.0.18",
-  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.18.zip",
-  "checksum": "bff98b90b48953e4ddd366a59d8704a8e89f932ebc601318d7f506990682426e",
+  "bundleId": "0.0.19",
+  "version": "0.0.19",
+  "url": "https://thegrimmestone.github.io/pegbound-updates/bundles/0.0.19.zip",
+  "checksum": "1022e1a943ea19917c09e8ab580319f70374fac2d45823eb284465cdd07a1ba2",
   "minAppVersion": "1.0.0",
-  "notes": "Hestia's Flame, distinct climbers, rail navigation boards, difficulty toggles, starting relics."
+  "notes": "Custom run stuff nested: secondary page off climber select with active-options badge."
 }
